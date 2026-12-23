@@ -1,0 +1,5 @@
+keyboard,default,config:0,a:kK,b:kJ,back:kRight Shift,start:kReturn,dpup:kE,dpdown:kD,dpleft:kS,dpright:kF,turboA:kI,turboB:kU,
+keyboard,default,config:1,a:k,b:k,back:k,start:k,dpup:k,dpdown:k,dpleft:k,dpright:k,turboA:k,turboB:k,
+keyboard,default,config:2,a:k,b:k,back:k,start:k,dpup:k,dpdown:k,dpleft:k,dpright:k,turboA:k,turboB:k,
+keyboard,default,config:3,a:k,b:k,back:k,start:k,dpup:k,dpdown:k,dpleft:k,dpright:k,turboA:k,turboB:k,
+
